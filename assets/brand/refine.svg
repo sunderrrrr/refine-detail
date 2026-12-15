@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 722 100" role="img" aria-labelledby="refine-title">
+  <title id="refine-title">REFINE.</title>
+  <g fill="#151B24" fill-rule="evenodd">
+    <path d="M0 100V0H106L123 17V52L108 67H95L128 100H85L55 70H32V100ZM32 23V47H85L91 41V29L85 23Z"/>
+    <path d="M136 0H249L225 24H168V39H236V60H168V76H249V100H136Z"/>
+    <path d="M259 0H374L350 24H291V41H358V64H291V100H259Z"/>
+    <path d="M381 0H413V100H381Z"/>
+    <path d="M426 100V0H461L521 60V0H552V100H518L457 39V100Z"/>
+    <path d="M565 0H678L654 24H597V39H665V60H597V76H678V100H565Z"/>
+  </g>
+  <path fill="#2449E8" d="M690 68H722V100H690Z"/>
+</svg>

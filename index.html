@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>REFINE. | Детейлинг, восстановление и защита автомобиля</title>
+  <meta name="description" content="REFINE. Концептуальный проект московской детейлинг-студии. Выберите зону автомобиля, чтобы подобрать уход и защиту.">
+  <meta name="theme-color" content="#F4F5F3">
+  <link rel="preload" href="assets/fonts/SofiaSans.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/fonts/Tektur.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/images/hero-car.webp" as="image" fetchpriority="high">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/scenes.css">
+  <script defer src="js/hero.js"></script>
+  <script defer src="js/catalog.js"></script>
+  <script defer src="js/scenes.js"></script>
+</head>
+<body id="top">
+  <header class="masthead wrap">
+    <a class="brand" href="#top" aria-label="REFINE. В начало">
+      <svg viewBox="0 0 171 100" aria-hidden="true">
+        <use href="#initial"/>
+        <path fill="var(--blue)" d="M139 68h32v32h-32z"/>
+      </svg>
+      <span lang="en">Automotive Detailing</span>
+    </a>
+    <a class="booking-link" href="#booking">Записаться
+      <svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M1 15 15 1M2 1h13v13"/></svg>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-label="Меню" aria-controls="navigation">
+      <span></span><span></span>
+    </button>
+    <nav id="navigation" aria-label="Основная навигация">
+      <a href="#services">Услуги</a>
+      <a href="#protection">Технологии</a>
+      <a href="#studio">Студия</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="map">
+        <svg class="wordmark" viewBox="0 0 722 100" role="img" aria-label="REFINE.">
+          <defs>
+            <path id="initial" fill-rule="evenodd" d="M0 100V0H106L123 17V52L108 67H95L128 100H85L55 70H32V100ZM32 23V47H85L91 41V29L85 23Z"/>
+            <g id="precision">
+              <use href="#initial"/>
+              <path d="M136 0H249L225 24H168V39H236V60H168V76H249V100H136Z"/>
+              <path d="M259 0H374L350 24H291V41H358V64H291V100H259Z"/>
+              <path d="M381 0H413V100H381Z"/>
+              <path d="M426 100V0H461L521 60V0H552V100H518L457 39V100Z"/>
+              <path d="M565 0H678L654 24H597V39H665V60H597V76H678V100H565Z"/>
+            </g>
+          </defs>
+          <use href="#precision"/>
+          <path fill="var(--graphite)" d="M690 68H722V100H690Z"/>
+        </svg>
+        <div class="assembly" role="group" aria-label="Выберите зону автомобиля">
+          <!-- Контуры из assets/masks встроены для работы без HTTP-сервера. -->
+          <svg class="vehicle" viewBox="0 0 1774 887" role="img" aria-label="Серебристый Porsche 911 GT3 в ракурсе три четверти спереди">
+            <defs>
+              <mask id="silhouette" maskUnits="userSpaceOnUse" x="0" y="0" width="1774" height="887">
+                <defs>
+                    <filter id="feather" x="0" y="0" width="1774" height="887" filterUnits="userSpaceOnUse">
+                      <feGaussianBlur stdDeviation="17"/>
+                    </filter>
+                  </defs>
+                  <g fill="#fff">
+                    <path filter="url(#feather)" d="M37 773 Q95 745 330 737 L1061 694 Q1577 641 1733 677 L1732 703 C1544 721 1370 748 1080 800 Q828 850 329 825 Q134 810 42 790Z"/>
+                    <path fill-rule="evenodd" d="M68 725 L68 717 Q68 713 89 703 C87 674 85 582 92 545 Q102 525 133 493 C156 459 194 383 244 363 C284 343 352 333 437 327 L561 319 Q536 311 541 299 C532 282 604 247 610 271 L610 277 C684 218 738 171 783 155 C856 132 964 122 1047 122 C1184 122 1301 142 1393 194 Q1472 194 1551 198 Q1559 181 1607 187 Q1613 189 1615 205 L1658 211 Q1689 206 1696 209 Q1699 248 1670 260 Q1631 273 1631 266 L1637 240 L1568 230 Q1559 256 1565 303 Q1607 311 1625 332 L1649 348 L1654 362 L1652 366 Q1684 395 1686 411 Q1688 477 1680 568 L1689 579 L1688 599 L1656 629 Q1634 707 1593 709 Q1550 714 1466 705 Q1443 702 1427 677 L1092 731 Q1055 798 997 799 L933 798 Q889 798 851 765 Q521 779 216 753 L135 746 Q94 738 68 725Z
+                      M1442 222 L1540 227 L1523 276 Q1480 249 1442 222Z
+                      M1541 274 L1561 219 L1566 215 L1552 249 L1549 281 Z
+                      M1580 211 Q1580 199 1591 202 L1593 210 Z"/>
+                  </g>
+              </mask>
+            </defs>
+            <image href="assets/images/hero-car.webp" width="1774" height="887" mask="url(#silhouette)"/>
+            <g class="highlight" data-mask="body">
+              <path fill-rule="evenodd" d="M229 502 C267 450 330 389 374 356 Q410 332 461 327 Q508 323 584 319 L615 318 C732 327 895 325 1000 335 Q855 335 732 392 Q651 442 548 513 Q543 515 534 515 C425 514 289 508 229 502 Z
+                  M254 487 L272 473 Q313 473 348 476 L334 489 Q330 493 320 493 L261 490 Q254 490 254 487 Z
+                  M451 497 L469 482 Q475 480 484 480 L572 484 L553 496 Q548 500 533 500 L451 498 Z
+                  M385 483 Q387 475 404 467 L427 469 Q409 488 388 491 Z"/>
+            </g>
+            <g class="highlight" data-mask="interior">
+              <path fill-rule="evenodd" d="M1149 307 Q1155 294 1176 282 C1196 269 1199 254 1208 228 Q1216 201 1244 202 C1266 200 1282 204 1289 225 L1299 262 C1304 276 1319 290 1313 314 L1303 316 C1304 297 1284 292 1256 289 Q1196 278 1176 328 L1153 329 Z"/>
+            </g>
+            <g class="highlight" data-mask="glass">
+              <path fill-rule="evenodd" d="M618 313 C673 269 715 207 759 166 Q791 155 875 151 C954 149 1012 151 1071 157 Q1102 160 1126 168 C1142 172 1148 178 1140 196 L1083 336 C1001 333 935 328 850 325 L659 320 Q640 316 618 313 Z"/>
+            </g>
+            <g class="highlight" data-mask="wheels">
+              <path fill-rule="evenodd" d="M1011 457 C1065 457 1109 521 1107 611 C1105 702 1061 770 1004 768 C948 765 909 694 912 610 C914 526 956 459 1011 457 Z
+                  M989 471 Q1003 464 1034 470 Q1029 514 1016 552 Q1010 573 1002 572 Q995 571 994 556 Z
+                  M1041 473 Q1072 490 1084 526 L1024 573 Q1016 577 1021 566 Q1038 509 1041 473 Z
+                  M1087 535 Q1099 562 1100 605 L1030 603 Q1022 601 1027 588 Z
+                  M1100 618 Q1098 658 1085 691 L1029 635 Q1024 623 1031 618 Z
+                  M1080 700 Q1066 734 1039 748 L1019 650 Q1018 641 1025 646 Z
+                  M1032 752 Q1014 761 985 754 L1001 659 Q1004 642 1012 649 Z
+                  M978 752 Q951 737 936 704 L985 647 Q994 638 995 650 Z
+                  M931 695 Q919 661 918 618 L977 618 Q985 620 980 633 Z
+                  M919 605 Q921 564 934 535 L980 586 Q986 600 974 605 Z
+                  M937 526 Q956 488 983 474 L990 562 Q990 579 981 571 Z"/>
+            </g>
+            <g class="highlight" data-mask="lights">
+              <path fill-rule="evenodd" d="M689 478 C687 455 710 425 738 404 C767 382 807 367 832 369 C859 370 873 390 866 415 C859 445 822 478 785 495 C758 508 724 515 704 504 Q689 497 689 478 Z"/>
+            </g>
+          </svg>
+          <button data-zone="body" data-point="489 411"><span>01</span>Кузов</button>
+          <button data-zone="interior" data-point="1242 261"><span>02</span>Салон</button>
+          <button data-zone="glass" data-point="864 222"><span>03</span>Стёкла</button>
+          <button data-zone="wheels" data-point="1006 608"><span>04</span>Колёса</button>
+          <button data-zone="lights" data-point="757 450"><span>05</span>Оптика</button>
+        </div>
+      </div>
+      <div class="hero-summary wrap">
+        <div>
+          <h1 id="headline">Точность <span>в каждой детали</span></h1>
+          <p class="lead">Детейлинг, восстановление <span>и защита автомобиля</span></p>
+        </div>
+        <div class="hero-action">
+          <p>Выберите зону автомобиля,<br>чтобы подобрать услуги</p>
+          <a class="action" href="#services">Подобрать комплекс
+            <svg width="20" height="18" viewBox="0 0 20 18" aria-hidden="true"><path d="M0 9h19M11 1l8 8-8 8"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene wrap" id="services" aria-labelledby="services-title">
+      <h2 id="services-title">Соберите свой комплекс</h2>
+      <p class="lead">Выберите необходимые процедуры. Мы согласуем состав работ после оценки автомобиля</p>
+      <div class="zone-switch" role="group" aria-label="Зона автомобиля">
+        <button data-zone="body" aria-pressed="true"><span>01</span>Кузов</button>
+        <button data-zone="interior" aria-pressed="false"><span>02</span>Салон</button>
+        <button data-zone="glass" aria-pressed="false"><span>03</span>Стёкла</button>
+        <button data-zone="wheels" aria-pressed="false"><span>04</span>Колёса</button>
+        <button data-zone="lights" aria-pressed="false"><span>05</span>Оптика</button>
+      </div>
+      <div class="grid detail">
+        <div class="detail-frame">
+          <img src="assets/images/zones/zone-body.webp" width="1536" height="1024" alt="" loading="lazy">
+        </div>
+        <div class="zone-info" data-detail="body">
+          <h3>Кузов</h3><p>Восстановление внешнего вида и защита лакокрасочного покрытия</p>
+        </div>
+        <div class="zone-info" data-detail="interior" hidden>
+          <h3>Салон</h3><p>Глубокая очистка и уход за материалами интерьера</p>
+        </div>
+        <div class="zone-info" data-detail="glass" hidden>
+          <h3>Стёкла</h3><p>Уход за остеклением и водоотталкивающая обработка</p>
+        </div>
+        <div class="zone-info" data-detail="wheels" hidden>
+          <h3>Колёса</h3><p>Удаление стойких загрязнений и защита дисков</p>
+        </div>
+        <div class="zone-info" data-detail="lights" hidden>
+          <h3>Оптика</h3><p>Восстановление прозрачности и защита фар</p>
+        </div>
+      </div>
+      <aside class="order-strip" aria-label="Ваш комплекс">
+        <p id="order-status" role="status" aria-atomic="true">Выберите процедуры</p>
+        <a class="action" href="#booking">Перейти к заявке</a>
+      </aside>
+      <p class="fine-print">Состав и стоимость зависят от состояния и размеров автомобиля, совместимости процедур и объёма работ. Цены демонстрационные.</p>
+      <p class="fine-print">Мойка, очистка и полировка могут входить в подготовку к другим процедурам. Состав подготовки и возможные пересечения уточняются после оценки автомобиля.</p>
+    </section>
+
+    <section class="scene wrap comparison" id="comparison" aria-labelledby="comparison-title">
+      <h2 id="comparison-title">Разница в деталях</h2>
+      <p class="lead">Посмотрите, как обработка меняет состояние поверхностей автомобиля</p>
+      <div class="mode-switch" role="group" aria-label="Поверхность для сравнения">
+        <button data-compare="body" aria-pressed="true">Кузов</button>
+        <button data-compare="interior" aria-pressed="false">Салон</button>
+        <button data-compare="lights" aria-pressed="false">Оптика</button>
+      </div>
+      <figure>
+        <div class="split">
+          <img loading="lazy" src="assets/images/comparison/body-before.webp" width="1536" height="896" alt="Кузов до обработки" draggable="false">
+          <img loading="lazy" src="assets/images/comparison/body-after.webp" width="1536" height="896" alt="Кузов после обработки" draggable="false">
+          <div class="split-handle" tabindex="0" role="slider" aria-label="Граница до и после обработки" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50" aria-valuetext="До 50%, после 50%">
+            <svg viewBox="0 0 32 32" width="36" height="36" aria-hidden="true">
+              <path d="M12 10l-6 6 6 6m8-12 6 6-6 6"/>
+            </svg>
+          </div>
+        </div>
+        <div class="split-labels" aria-hidden="true"><span>До обработки</span><span>После обработки</span></div>
+        <figcaption>Визуальная демонстрация возможного результата. Концептуальные изображения</figcaption>
+      </figure>
+      <div class="scene-action">
+        <p id="comparison-service"></p>
+        <div class="offer">
+          <button class="action" id="comparison-add" type="button" aria-describedby="comparison-service">Добавить услугу</button>
+          <a class="text-link" href="#booking" hidden>Перейти к заявке</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene blue" id="protection" aria-labelledby="protection-title">
+      <div class="wrap grid">
+        <div class="technology-copy">
+          <h2 id="protection-title">Защита начинается с поверхности</h2>
+          <div class="mode-switch" role="group" aria-label="Технология защиты">
+            <button data-tech="film" aria-pressed="true">Защитная плёнка</button>
+            <button data-tech="ceramic" aria-pressed="false">Керамическое покрытие</button>
+          </div>
+          <p data-tech-copy="film">Прозрачный физический барьер для лакокрасочного покрытия. Помогает защитить оклеенные участки от сколов и мелких механических повреждений</p>
+          <p data-tech-copy="ceramic" hidden>Придаёт поверхности гидрофобные свойства, облегчает очистку и подчёркивает блеск покрытия</p>
+        </div>
+        <figure class="technology-media">
+          <div class="macro" data-tech-media="film">
+            <img loading="lazy" src="assets/images/protection/film.webp" width="1536" height="1024" alt="Кромка прозрачной плёнки над лакокрасочным покрытием">
+            <svg viewBox="0 0 300 200" aria-hidden="true">
+              <path pathLength="1" d="M114 58 89 33H21"/>
+              <path pathLength="1" d="M198 134 222 158h57"/>
+              <rect x="112" y="56" width="4" height="4"/><rect x="196" y="132" width="4" height="4"/>
+            </svg>
+            <span class="macro-label film-edge">Кромка плёнки</span><span class="macro-label film-paint">Лакокрасочное покрытие</span>
+          </div>
+          <div class="macro" data-tech-media="ceramic" hidden>
+            <img loading="lazy" src="assets/images/protection/ceramic.webp" width="1536" height="1024" alt="Аппликатор наносит керамический состав на лак">
+            <img class="droplets" loading="lazy" src="assets/images/protection/droplets.webp" width="1536" height="1024" alt="Капли воды на гидрофобной поверхности">
+            <svg class="application" viewBox="0 0 300 200" aria-hidden="true">
+              <path pathLength="1" d="M219 76 189 46H41"/><rect x="217" y="74" width="4" height="4"/>
+            </svg>
+            <span class="macro-label application">Нанесение состава</span>
+            <svg class="water" viewBox="0 0 300 200" aria-hidden="true">
+              <path pathLength="1" d="M150 100 179 129h99"/><rect x="148" y="98" width="4" height="4"/>
+            </svg>
+            <span class="macro-label water">Гидрофобная поверхность</span>
+          </div>
+          <figcaption>Концептуальные изображения</figcaption>
+        </figure>
+        <div class="technology-action offer">
+          <button class="action" id="technology-add" type="button">Добавить в комплекс</button>
+          <a class="text-link" href="#booking" hidden>Перейти к заявке</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene wrap" id="studio" aria-labelledby="studio-title">
+      <h2 id="studio-title">Внимание к каждой поверхности</h2>
+      <div class="grid studio-intro">
+        <img loading="lazy" src="assets/images/studio/studio.webp" width="1536" height="1024" alt="Серебристый автомобиль в светлом рабочем боксе">
+        <p class="lead">Работа с автомобилем начинается с оценки его состояния. Подбираем подходящие процедуры, согласовываем состав работ и контролируем результат на каждом этапе.</p>
+      </div>
+      <div class="grid studio-process">
+        <figure class="studio-photos">
+          <img loading="lazy" src="assets/images/studio/polishing.webp" width="1536" height="1024" alt="Полировальная машинка на переднем крыле">
+          <div class="studio-equipment">
+            <img loading="lazy" src="assets/images/studio/equipment.webp" width="1536" height="1024" alt="Инструменты и материалы на рабочей тележке">
+          </div>
+          <figcaption>Концептуальные изображения студии</figcaption>
+        </figure>
+        <ol role="list">
+          <li><strong>Оценка</strong>Изучаем состояние автомобиля и определяем необходимые процедуры.</li>
+          <li><strong>Подготовка</strong>Подготавливаем поверхности и материалы к обработке.</li>
+          <li><strong>Обработка</strong>Выполняем согласованный комплекс процедур.</li>
+          <li><strong>Контроль</strong>Проверяем результат перед передачей автомобиля.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="scene dark" id="booking" aria-labelledby="booking-title">
+      <div class="wrap">
+        <h2 id="booking-title">Ваш автомобиль. Ваш комплекс</h2>
+        <p class="lead">Согласуем состав работ, стоимость и удобное время посещения</p>
+        <div class="grid booking-grid">
+          <div>
+            <div id="booking-empty">
+              <p>Выберите процедуры в разделе услуг, чтобы составить комплекс.</p>
+              <a href="#services" class="action">Подобрать комплекс</a>
+            </div>
+            <ul id="booking-items" class="lines" aria-label="Выбранные процедуры" hidden></ul>
+            <p id="booking-total" class="booking-total" hidden></p>
+            <a id="booking-back" class="text-link" href="#services" hidden>Вернуться к подбору</a>
+          </div>
+          <div>
+            <p class="fine-print">Демонстрационная форма. Заявка формируется на этой странице, данные не отправляются.</p>
+            <form id="request-form" hidden>
+              <label for="car-model">Марка и модель автомобиля</label>
+              <input id="car-model" type="text" required maxlength="120">
+              <label for="request-comment">Комментарий к заказу <span>(необязательно)</span></label>
+              <textarea id="request-comment" rows="3" maxlength="1000"></textarea>
+              <button class="action" type="submit">Сформировать заявку</button>
+            </form>
+            <div id="request-result" hidden>
+              <label for="request-text">Текст заявки</label>
+              <textarea id="request-text" rows="7" readonly></textarea>
+              <button id="copy-request" class="action" type="button">Скопировать заявку</button>
+            </div>
+            <p id="request-status" role="status"></p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <p id="selection-status" class="visually-hidden" role="status"></p>
+  </main>
+
+  <footer class="blue scene" id="contacts">
+    <div class="wrap">
+      <nav aria-label="Навигация в подвале">
+        <a href="#services">Услуги</a><a href="#protection">Технологии</a>
+        <a href="#studio">Студия</a><a href="#booking">Записаться</a>
+      </nav>
+      <a href="#top" aria-label="REFINE. В начало">
+        <svg viewBox="0 0 722 100" aria-hidden="true">
+          <use href="#precision"/><path d="M690 68H722V100H690Z"/>
+        </svg>
+      </a>
+      <p>REFINE. - концептуальный проект детейлинг-студии</p>
+    </div>
+  </footer>
+</body>
+</html>

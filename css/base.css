@@ -1,0 +1,129 @@
+@font-face {
+  font-family: "Sofia Sans";
+  src: url("../assets/fonts/SofiaSans.ttf") format("truetype");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: Tektur;
+  src: url("../assets/fonts/Tektur.ttf") format("truetype");
+  font-weight: 500 700;
+  font-display: swap;
+}
+
+:root {
+  --porcelain: #f4f5f3;
+  --graphite: #151b24;
+  --blue: #2449e8;
+  --alloy: #d8dfe3;
+  --pure: #fff;
+  --display: Tektur, sans-serif;
+  --ease: cubic-bezier(.2,.8,.2,1);
+  --columns: 12;
+  --gap: 24px;
+  --gutter: min(3.88889vw, 67.2px);
+  --width: 1728px;
+  --focus: var(--blue);
+  --line: #bbc1c4;
+  --radius: 2px;
+  --heading: clamp(42px, 4.444vw, 64px);
+  --zone: 40px;
+  --number: 14px;
+  --intro: 21px;
+  --procedure: 20px;
+  --activation: 210ms;
+  --change: 440ms;
+  --selection: 280ms;
+  background: var(--porcelain);
+  color: var(--graphite);
+  font: 400 18px/1.333 "Sofia Sans", Tektur, sans-serif;
+  accent-color: var(--blue);
+  scrollbar-color: var(--graphite) var(--porcelain);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+body, h1, h2, h3, p, figure { margin: 0; }
+img, svg { display: block; }
+img { width: 100%; height: auto; }
+svg { fill: currentColor; }
+button, a { color: inherit; touch-action: manipulation; }
+a { text-decoration: none; text-underline-offset: .25em; }
+button {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  cursor: pointer;
+}
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 4px; }
+::selection { color: var(--pure); background: var(--graphite); }
+h1, h2, h3 { font-family: var(--display); font-weight: 600; }
+h2 {
+  font-size: var(--heading);
+  line-height: 1.07;
+  letter-spacing: -.025em;
+  text-wrap: balance;
+}
+h3 { font-size: var(--zone); font-weight: 500; line-height: 1.12; }
+.lead { font-size: var(--intro); line-height: 1.333; }
+.wrap { width: calc(min(100%, var(--width)) - 2 * var(--gutter)); margin-inline: auto; }
+.grid { display: grid; grid-template-columns: repeat(var(--columns), minmax(0, 1fr)); gap: var(--gap); }
+
+nav { display: flex; align-items: center; gap: clamp(24px, 4.16vw, 64px); }
+nav a, .booking-link {
+  display: inline-flex;
+  align-items: center;
+  font: 500 17px/22px "Sofia Sans", sans-serif;
+  min-height: 44px;
+}
+nav a:hover, .booking-link:hover { text-decoration: underline; }
+
+.action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 62px;
+  padding: 12px 20px 12px 22px;
+  border-radius: var(--radius);
+  background: var(--blue);
+  color: var(--pure);
+  font: 600 18px/24px "Sofia Sans", sans-serif;
+  transition: background-color var(--activation) var(--ease);
+}
+.action:hover { background: var(--graphite); }
+.action svg, .booking-link svg { fill: none; stroke: currentColor; stroke-width: 2; }
+[data-zone] { display: flex; align-items: center; font-weight: 600; min-height: 44px; }
+[data-zone] > span {
+  font: 600 var(--number)/1.3 var(--display);
+  color: var(--blue);
+  font-variant-numeric: tabular-nums;
+}
+
+@media (max-width: 1199px) {
+  :root { --columns: 8; --gutter: 32px; --gap: 20px; --zone: 32px; }
+}
+@media (max-width: 767px) {
+  :root {
+    --columns: 4;
+    --gutter: 20px;
+    --gap: 12px;
+    --heading: 34px;
+    --zone: 28px;
+    --number: 12px;
+    --intro: 20px;
+    --procedure: 18px;
+    font-size: 16px;
+    line-height: 1.375;
+  }
+  .lead { line-height: 1.25; }
+  nav a, .booking-link { font-size: 16px; }
+  .action { min-height: 58px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :root { --activation: 0s; --selection: 0s; --change: 0s; }
+}
