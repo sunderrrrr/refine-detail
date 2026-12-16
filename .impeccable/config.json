@@ -1,0 +1,17 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "cramped-padding",
+        "value": "*",
+        "files": [
+          "index.html"
+        ],
+        "createdAt": "2026-12-16T13:35:10.189Z",
+        "reason": "CSS supplies 25–48px of padding below the hero divider and 64–128px of vertical padding plus a 20px minimum horizontal gutter for colored sections. The mode-switch baseline intentionally joins the active tab underline; 48px buttons center the labels above it."
+      }
+    ]
+  }
+}
